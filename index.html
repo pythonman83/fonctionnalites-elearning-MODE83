@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Analyse complète des 47 fonctionnalités de la plateforme e-learning MODE 83 — 27 côté utilisateur et 20 côté administrateur.">
+    <meta name="author" content="MODE 83 — Centre de formation numérique, Draguignan">
+    <meta name="theme-color" content="#0a0e27">
+    <meta name="robots" content="index, follow">
+    
+
+    <!-- Preconnect pour performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+    <title>MODE 83 E-Learning — Analyse des 47 fonctionnalités</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+       
+    </style>
+</head>
+
+<body>
+    <!-- Skip link accessibilité -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Bouton thème sombre / clair -->
+    <button class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Basculer entre le mode sombre et le mode clair"
+            title="Changer de thème">
+        <i class="bi bi-sun-fill" aria-hidden="true" id="themeIcon"></i>
+    </button>
+
+    <!-- ============================================================
+         HERO SECTION
+         ============================================================ -->
+    <header class="hero" role="banner">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="hero-badge" role="status">
+                        <i class="bi bi-gem" aria-hidden="true"></i>
+                        Analyse complète — <span id="heroBadgeDate"></span>
+                    </div>
+                    <!-- Pour afficher la date dans le badge -->
+                    <script>
+                    (function(){
+                        var d = new Date();
+                        var t = document.getElementById('heroBadgeDate');
+                        t.setAttribute('datetime', d.toISOString().split('T')[0]);
+                        t.textContent = d.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+                    })();
+                    </script>
+                    <!-- Pour afficher la date dans le badge -->
+
+                    <!-- Pour afficher que l'année, remplacer le script par celui-ci -->
+                    <script>
+                    // (function(){
+                    //     var d = new Date();
+                    //     var m = d.toLocaleDateString('fr-FR',{month:'long',year:'numeric'});
+                    //     document.getElementById('heroBadgeDate').textContent = m.charAt(0).toUpperCase() + m.slice(1);
+                    // })();
+                    // </script>
+                    <!-- Pour afficher que l'année, remplacer le script par celui-ci -->
+
+                    <h1>
+                        <span class="text-gold">Les 47 fonctionnalités</span><br>
+                        de la plateforme E-Learning
+                    </h1>
+                    <p class="lead">
+                        Inventaire détaillé de l'application <strong>MODE 83</strong> <br> —
+                        27 côté utilisateur et 20 côté administrateur, organisées par domaine fonctionnel.
+                    </p>
+
+                    <div class="counter-grid" role="list" aria-label="Statistiques des fonctionnalités">
+                        <div class="counter-card reveal" role="listitem">
+                            <div class="counter-number" data-target="47" aria-label="47 fonctionnalités au total">0</div>
+                            <div class="counter-label">Total</div>
+                        </div>
+                        <div class="counter-card reveal" role="listitem">
+                            <div class="counter-number" data-target="27" aria-label="27 fonctionnalités utilisateur">0</div>
+                            <div class="counter-label">Utilisateur</div>
+                        </div>
+                        <div class="counter-card reveal" role="listitem">
+                            <div class="counter-number" data-target="20" aria-label="20 fonctionnalités administrateur">0</div>
+                            <div class="counter-label">Admin</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image circulaire des 47 fonctionnalités -->
+                <div class="col-lg-4 text-center mt-4 mt-lg-0 reveal">
+                    <div class="hero-visual">
+                        <img src="images/favicon.webp"
+                            alt="Les 47 fonctionnalités de la plateforme E-Learning"
+                            class="hero-visual-img img-fluid">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================
+         CONTENU PRINCIPAL
+         ============================================================ -->
+    <main id="main-content" role="main">
+
+        <!-- ========================================================
+             SECTION : CÔTÉ UTILISATEUR (27)
+             ======================================================== -->
+        <section class="feature-section" aria-labelledby="user-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label" aria-hidden="true">Côté utilisateur</div>
+                    <h2 id="user-heading"><span class="text-gold">27</span> fonctionnalités utilisateur</h2>
+                    <p style="font-size: 1.15rem;">Tout ce que les visiteurs et étudiants peuvent faire sur la plateforme.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- VISITEUR (non connecté) -->
+                    <div class="col-lg-6 reveal">
+                        <div class="panel">
+                            <div class="feature-group">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--sapphire),#60a5fa)">
+                                        <i class="bi bi-globe2" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="visitor-heading">Visiteur <span class="d-none d-sm-inline">— non connecté</span></h3>
+                                    <span class="group-count" aria-label="11 fonctionnalités">11</span>
+                                </div>
+                                <div role="list" aria-labelledby="visitor-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">1</span>
+                                        <span class="feature-text"><strong>Page d'accueil</strong> avec présentation, statistiques globales et cours récents paginés</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">2</span>
+                                        <span class="feature-text"><strong>Catalogue des cours</strong> avec recherche par titre</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">3</span>
+                                        <span class="feature-text"><strong>Filtrage des cours</strong> par catégorie et niveau de difficulté</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">4</span>
+                                        <span class="feature-text"><strong>Pagination côté serveur</strong> sur l'accueil et le catalogue</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">5</span>
+                                        <span class="feature-text"><strong>Page À propos</strong> — contenu CMS dynamique</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">6</span>
+                                        <span class="feature-text"><strong>Page Contact</strong> — contenu CMS dynamique</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">7</span>
+                                        <span class="feature-text"><strong>Vérification publique de certificat</strong> via code unique</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">8</span>
+                                        <span class="feature-text"><strong>Inscription</strong> avec consentement RGPD et cookies</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">9</span>
+                                        <span class="feature-text"><strong>Connexion sécurisée</strong> — bcrypt + protection CSRF</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">10</span>
+                                        <span class="feature-text"><strong>Traduction FR ↔ EN</strong> via Google Translate avec fix layout</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">11</span>
+                                        <span class="feature-text"><strong>PWA</strong> — installation mobile/desktop + cache hors ligne</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ÉTUDIANT CONNECTÉ -->
+                    <div class="col-lg-6 reveal">
+                        <div class="panel">
+                            <div class="feature-group">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--emerald),#34d399)">
+                                        <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="student-heading">Étudiant connecté</h3>
+                                    <span class="group-count" aria-label="16 fonctionnalités">16</span>
+                                </div>
+                                <div role="list" aria-labelledby="student-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">12</span>
+                                        <span class="feature-text"><strong>Tableau de bord</strong> avec 4 statistiques (cours, terminés, moyenne quiz, certificats)</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">13</span>
+                                        <span class="feature-text"><strong>Graphique de progression</strong> interactif (Chart.js)</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">14</span>
+                                        <span class="feature-text"><strong>Inscription à un cours</strong></span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">15</span>
+                                        <span class="feature-text"><strong>Leçons séquentielles</strong> avec déblocage progressif</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">16</span>
+                                        <span class="feature-text"><strong>Vidéos YouTube intégrées</strong> dans les leçons</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">17</span>
+                                        <span class="feature-text"><strong>Marquage de leçon terminée</strong> — progression AJAX temps réel</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">18</span>
+                                        <span class="feature-text"><strong>Quiz d'évaluation</strong> avec score de passage à 70 %</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">19</span>
+                                        <span class="feature-text"><strong>Résultats de quiz</strong> — score, réussite ou échec</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">20</span>
+                                        <span class="feature-text"><strong>Historique des tentatives</strong> de quiz</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">21</span>
+                                        <span class="feature-text"><strong>Certificats automatiques</strong> de complétion</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">22</span>
+                                        <span class="feature-text"><strong>Impression / export PDF</strong> des certificats</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">23</span>
+                                        <span class="feature-text"><strong>Gestion du profil</strong> — prénom, nom, biographie</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">24</span>
+                                        <span class="feature-text"><strong>Politique de confidentialité</strong> RGPD</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">25</span>
+                                        <span class="feature-text"><strong>Export des données</strong> personnelles au format JSON</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">26</span>
+                                        <span class="feature-text"><strong>Suppression de compte</strong> avec confirmation (droit à l'oubli)</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">27</span>
+                                        <span class="feature-text"><strong>Déconnexion sécurisée</strong></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SECTION : CÔTÉ ADMINISTRATEUR (20)
+             ======================================================== -->
+        <section class="feature-section" aria-labelledby="admin-heading" style="padding-top:0;">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label" aria-hidden="true">Côté administrateur</div>
+                    <h2 id="admin-heading"><span class="text-gold">20</span> fonctionnalités administrateur</h2>
+                    <p style="font-size: 1.15rem;">Toutes les capacités de gestion du back-office.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Dashboard & Stats -->
+                    <div class="col-lg-6 reveal">
+                        <div class="panel">
+                            <div class="feature-group">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--amethyst),#a78bfa)">
+                                        <i class="bi bi-speedometer2" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="admin-dash-heading">Dashboard et statistiques</h3>
+                                    <span class="group-count" aria-label="3 fonctionnalités">3</span>
+                                </div>
+                                <div role="list" aria-labelledby="admin-dash-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">1</span>
+                                        <span class="feature-text"><strong>Tableau de bord admin</strong> avec 6 KPI (étudiants, cours, inscriptions, complétés, certificats, taux quiz)</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">2</span>
+                                        <span class="feature-text"><strong>Graphique de complétion</strong> — Doughnut, auto-refresh 30 s</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">3</span>
+                                        <span class="feature-text"><strong>Graphique moyennes des quiz</strong> — barres par quiz</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="feature-group">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--coral),#fb923c)">
+                                        <i class="bi bi-journal-richtext" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="admin-courses-heading">Gestion des cours</h3>
+                                    <span class="group-count" aria-label="5 fonctionnalités">5</span>
+                                </div>
+                                <div role="list" aria-labelledby="admin-courses-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">4</span>
+                                        <span class="feature-text"><strong>CRUD Cours</strong> — créer, modifier, supprimer</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">5</span>
+                                        <span class="feature-text"><strong>Toggle publication / brouillon</strong></span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">6</span>
+                                        <span class="feature-text"><strong>CRUD Leçons</strong> — créer et supprimer</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">7</span>
+                                        <span class="feature-text"><strong>Gestion vidéos YouTube</strong> — ajout et suppression</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">8</span>
+                                        <span class="feature-text"><strong>Toggle visibilité</strong> des vidéos YouTube</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="feature-group" style="margin-bottom:0;">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--ruby),#f87171)">
+                                        <i class="bi bi-patch-question-fill" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="admin-quiz-heading">Gestion des quiz</h3>
+                                    <span class="group-count" aria-label="3 fonctionnalités">3</span>
+                                </div>
+                                <div role="list" aria-labelledby="admin-quiz-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">9</span>
+                                        <span class="feature-text"><strong>Créer un quiz</strong> lié à un cours</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">10</span>
+                                        <span class="feature-text"><strong>Modifier un quiz</strong> existant</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">11</span>
+                                        <span class="feature-text"><strong>Questions et réponses</strong> — ajout et suppression</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Utilisateurs, Admins, CMS, Logs -->
+                    <div class="col-lg-6 reveal">
+                        <div class="panel">
+                            <div class="feature-group">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--sapphire),#60a5fa)">
+                                        <i class="bi bi-people-fill" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="admin-users-heading">Gestion des utilisateurs</h3>
+                                    <span class="group-count" aria-label="5 fonctionnalités">5</span>
+                                </div>
+                                <div role="list" aria-labelledby="admin-users-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">12</span>
+                                        <span class="feature-text"><strong>Liste des étudiants</strong> avec statuts</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">13</span>
+                                        <span class="feature-text"><strong>Activation / désactivation</strong> des comptes</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">14</span>
+                                        <span class="feature-text"><strong>Édition profil étudiant</strong> — biographie, informations</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">15</span>
+                                        <span class="feature-text"><strong>Photo de profil étudiant</strong> — upload et suppression</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">16</span>
+                                        <span class="feature-text"><strong>Photo de profil admin</strong> — upload et suppression</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="feature-group">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--gold-dark),var(--gold))">
+                                        <i class="bi bi-shield-lock-fill" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="admin-superadmin-heading">Gestion des administrateurs</h3>
+                                    <span class="group-count" aria-label="1 fonctionnalité">1</span>
+                                </div>
+                                <div role="list" aria-labelledby="admin-superadmin-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">17</span>
+                                        <span class="feature-text"><strong>CRUD Administrateurs</strong> — créer, modifier, supprimer, activer/désactiver (super admin)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="feature-group" style="margin-bottom:0;">
+                                <div class="group-title">
+                                    <div class="group-icon" style="background:linear-gradient(135deg,var(--emerald),#34d399)">
+                                        <i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 id="admin-cms-heading">Pages CMS et logs</h3>
+                                    <span class="group-count" aria-label="3 fonctionnalités">3</span>
+                                </div>
+                                <div role="list" aria-labelledby="admin-cms-heading">
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">18</span>
+                                        <span class="feature-text"><strong>Gestion pages CMS</strong> — édition, toggle actif/inactif</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">19</span>
+                                        <span class="feature-text"><strong>Journal des logs</strong> — IP, user-agent, horodatage, actions</span>
+                                    </div>
+                                    <div class="feature-item" role="listitem">
+                                        <span class="feature-num" aria-hidden="true">20</span>
+                                        <span class="feature-text"><strong>Consultation des certificats</strong> délivrés</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================
+             SECTION : FONCTIONNALITÉS TRANSVERSES
+             ======================================================== -->
+        <section class="feature-section" aria-labelledby="transverse-heading" style="padding-top:0; padding-bottom:2rem;">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label" aria-hidden="true">Transverses</div>
+                    <h2 id="transverse-heading">Fonctionnalités <span class="text-gold">communes</span></h2>
+                    <p style="font-size: 1.15rem;">Éléments intégrés dans toute l'application, côté utilisateur comme administrateur.</p>
+                </div>
+
+                <div class="transverse-grid reveal" role="list" aria-label="Fonctionnalités transverses">
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-shield-check" aria-hidden="true"></i> Protection CSRF sur chaque formulaire</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-code-slash" aria-hidden="true"></i> Sanitization XSS systématique</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-lock-fill" aria-hidden="true"></i> En-têtes HTTP de sécurité</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-key-fill" aria-hidden="true"></i> Sessions sécurisées (HttpOnly, 1 h)</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-cookie" aria-hidden="true"></i> Bandeau cookies RGPD horodaté</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i> Page 404 personnalisée</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-search" aria-hidden="true"></i> SEO — sitemap.xml et robots.txt</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-tags-fill" aria-hidden="true"></i> Balises meta et HTML5 sémantique</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-universal-access" aria-hidden="true"></i> Accessibilité WCAG 2.1 AA</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-phone" aria-hidden="true"></i> Responsive mobile-first</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-stars" aria-hidden="true"></i> Animations scroll-triggered</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-arrow-up-circle" aria-hidden="true"></i> Bouton retour haut de page avec sons</div>
+                    <div class="transverse-chip" role="listitem"><i class="bi bi-palette-fill" aria-hidden="true"></i> Thème sombre Navy et Gold</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>
+                <strong>MODE 83</strong> — Centre de formation numérique — Draguignan (Var)<br>
+                Projet fil rouge <strong>créé par Jean-Claude Lugo, formateur</strong> — Pour le
+                Titre Professionnel DWWM — Session 2026<br>
+                <small>Analyse effectuée le <time id="autoDate"></time></small>
+                <script>
+                (function(){
+                    var d = new Date();
+                    var t = document.getElementById('autoDate');
+                    t.setAttribute('datetime', d.toISOString().split('T')[0]);
+                    t.textContent = d.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+                })();
+                </script>
+            </p>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+         BOUTON RETOUR HAUT DE PAGE
+         ============================================================ -->
+    <button class="back-to-top"
+            id="backToTop"
+            type="button"
+            aria-label="Retour en haut de la page"
+            title="Retour en haut">
+        <span class="btt-arrow" aria-hidden="true">
+            <i class="bi bi-chevron-up"></i>
+            <i class="bi bi-chevron-up"></i>
+        </span>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+    
+
+    <script src="js/script.js"></script>
+    <script>
+    
+    </script>
+</body>
+</html>
